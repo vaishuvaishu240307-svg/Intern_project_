@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Page</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Adding Inter font as used in your CSS -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Welcome to the New Page</h1>
+            <button id="theme-toggle">Toggle Dark Mode</button>
+        </header>
+        
+        <main>
+            <div class="card">
+                <h2>Content Section</h2>
+                <p>This is a starter HTML file linked to your existing style.css. You can start building your content here.</p>
+            </div>
+        </main>
+    </div>
+
+    <!-- Basic script for theme toggle based on your CSS variables -->
+    <script>
+        const themeToggle = document.getElementById('theme-toggle');
+        themeToggle.addEventListener('click', () => {
+            if (document.body.getAttribute('data-theme') === 'dark') {
+                document.body.removeAttribute('data-theme');
+            } else {
+                document.body.setAttribute('data-theme', 'dark');
+            }
+        });
+    </script>
+</body>
+</html>
